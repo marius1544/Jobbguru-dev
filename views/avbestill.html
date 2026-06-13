@@ -1,0 +1,21 @@
+ <main class="flow-shell section">
+    <div class="container flow-grid cancel-flow-grid">
+      <section class="flow-card token-panel" aria-labelledby="cancelTitle">
+        <p class="flow-kicker">Avbestill booking</p>
+        <h1 id="cancelTitle">Avbestill timen din</h1>
+        <p class="flow-lead">
+          Skriv inn koden du fikk på SMS. Nar avbestillingen lykkes, settes timen som avbestilt og blir tilgjengelig igjen.
+        </p>
+
+        <label class="token-label" for="cancelToken">Kode fra SMS</label>
+        <input type="text" id="cancelToken" placeholder="Skriv inn token" autocomplete="one-time-code" />
+
+        <button id="cancelButton" class="buttons-class" type="button">Avbestill timen</button>
+        <p id="cancelStatus" class="status-message" aria-live="polite"></p>
+
+        <div id="loader" class="hidden">
+          <div class="spinner"></div>
+        </div>
+      </section>
+    </div>
+  </main>

@@ -1,0 +1,41 @@
+<section class="flow-shell section">
+  <div class="container flow-grid">
+    <div class="flow-card token-panel">
+      <p class="flow-kicker">Bekreft booking</p>
+      <h1>Legg inn koden du fikk på SMS</h1>
+      <p class="flow-lead">
+        Når koden er verifisert, bekrefter vi timen din og tar deg videre til oppsummeringen.
+      </p>
+
+      <label class="token-label" for="token">Engangskode</label>
+      <input type="text" id="token" placeholder="Skriv inn token" autocomplete="one-time-code" />
+      <button id="verifyButton" class="buttons-class" type="button">Verifiser booking</button>
+
+      <p id="verifyStatus" class="status-message" aria-live="polite"></p>
+
+      <div id="loader" style="display:none;">
+        <div class="spinner"></div>
+      </div>
+    </div>
+
+    <aside class="flow-card booking-review">
+      <p class="flow-kicker">Din booking</p>
+      <h2>Dette følger videre</h2>
+
+      <div class="summary-card">
+        <div class="summary-row">
+          <span>Navn</span>
+          <strong id="verifySummaryName">Ikke registrert</strong>
+        </div>
+        <div class="summary-row">
+          <span>Telefon</span>
+          <strong id="verifySummaryPhone">Ikke registrert</strong>
+        </div>
+        <div class="summary-row">
+          <span>Tidspunkt</span>
+          <strong id="verifySummaryDateTime">Ikke valgt</strong>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>

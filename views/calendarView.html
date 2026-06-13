@@ -1,0 +1,96 @@
+ <header class="site-header">
+    <div class="container nav">
+      <a href="#hero" class="logo">
+        <img class="logo-mark" src="./ikoner/logo_utenColor.svg" alt="" aria-hidden="true">
+        <span>Jobbguru</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Åpne meny" aria-expanded="false" aria-controls="primaryNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primaryNav" class="nav-links">
+        <a href="#booking">Book time</a>
+        <a href="#about">Om oss</a>
+        <a href="#about-me">Om meg</a>
+        <a href="#contact">Kontakt</a>
+        <a id="cancelBooking">Avbestill</a>
+      </nav>
+    </div>
+  </header>
+
+<section id="hero" class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <h1><span class="hero-title">Finn den riktige karrieren for deg</span></h1>
+      <p>
+        Vi hjelper deg med å finne retningen som passer for akkurat deg.
+        Book en samtale ved hjelp av kalenderen nedenfor.
+      </p>
+      <a href="#booking" class="buttons-class">Book en samtale</a>
+    </div>
+  </div>
+</section>
+
+<section id="booking" class="booking section">
+  <div class="container">
+    <h2 class="section-title">Velg en dato og tid som passer for deg</h2>
+
+    <div class="booking-grid">
+      <div class="calendar-card card">
+        <div class="calendar-header">
+          <button id="prevMonth" class="calendar-nav-btn" type="button">&#10094;</button>
+          <h3 id="monthLabel">April 2026</h3>
+          <button id="nextMonth" class="calendar-nav-btn" type="button">&#10095;</button>
+        </div>
+
+        <div class="weekday-row">
+          <span>Ma</span>
+          <span>Ti</span>
+          <span>On</span>
+          <span>To</span>
+          <span>Fr</span>
+          <span>Lørdag</span>
+          <span>Søndag</span>
+        </div>
+
+        <div id="calendarDays" class="calendar-days"></div>
+
+        <p class="helper-text">
+          Når du trykker på en dato, vil du få opp tidspunkter som er ledige under.
+        </p>
+      </div>
+
+      <div class="booking-form-side">
+        <div class="card form-card">
+          <h3>Dine opplysninger</h3>
+          <form id="bookingForm">
+            <label for="fornavn">Fornavn</label>
+            <input id="fornavn" name="fornavn" type="text" placeholder="Ditt fornavn" required />
+
+            <label for="etternavn">Etternavn</label>
+            <input id="etternavn" name="etternavn" type="text" placeholder="Ditt etternavn" required />
+
+            <label for="phone">Telefon</label>
+            <input id="phone" name="phone" type="tel" placeholder="123 45 678" inputmode="tel" autocomplete="tel-national" required />
+            <p>Vi lagrer noe brukerdata. <a id="personVern" class="link">Les mer her.</a></p>
+            <div class="cf-turnstile" data-sitekey="0x4AAAAAAClog7Y8kP4yEqlc"></div>
+            <button class="buttons-class" id="confirmBtn" type="submit">Bestill time</button>
+          </form>
+
+          <div id="loader" style="display:none;">
+            <div class="spinner"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="times-section">
+        <h3>Velg tidspunkt</h3>
+        <p id="timeHeading" class="times-subtitle">Ingen dato valgt enda</p>
+        <div id="timeSlots" class="time-slots"></div>
+      </div>
+    </div>
+  </div>
+</section>
